@@ -83,6 +83,30 @@ text
 - `background/` - Background images for UI.
 - `requirements.txt` - Python dependencies.
 
+data/
+monuments/
+culture/
+traditions/
+folktales/
+models/
+cultural_classifier.pth
+text_classifier.pth
+text_vectorizer.pkl
+background/
+monuments_image.jpg
+culture_image.jpg
+traditions_image.jpg
+folktales_image.jpg
+app.py
+local_utils.py
+swecha_api.py
+swecha_config.py
+README.md
+CONTRIBUTING.md
+CHANGELOG.md
+LICENSE
+requirements.txt
+
 ---
 
 ## Usage
