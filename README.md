@@ -40,8 +40,10 @@ The application is hosted at:
 https://huggingface.co/spaces/Sudheshnaa/telugu-cultural-heritage
 
 ## Demo Video of the working website
+https://drive.google.com/file/d/1jPVb9vv10VhiKKS6Lt0yCz8Q1kzRNifY/view?usp=sharing
 
 ## Images of the working website 
+https://drive.google.com/drive/folders/1oZK-JHCd782FKb3l_mkUVgOyGQZngUMV?usp=sharing
 
 ## Getting Started
 
