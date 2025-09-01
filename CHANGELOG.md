@@ -65,13 +65,3 @@ All notable changes to this project will be documented in this file.
 - Enhanced error handling during file uploads and processing
 
 ---
-
-## Notes
-
-- Dates “YYYY-MM-DD” to be filled with actual release dates upon deployment.
-- This changelog follows the [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) conventions.
-- For past releases and detailed commit histories, refer to project repository.
-
----
-
-*This document is generated based on project files and architecture provided.*
