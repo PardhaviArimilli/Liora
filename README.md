@@ -4,6 +4,9 @@ A digital platform dedicated to preserving, exploring, and celebrating the rich 
 
 ---
 
+## Team name
+Innofrage
+
 ## Team Members
 
 - **Syed ArifUddin**
