@@ -35,6 +35,14 @@ This project aims to build a comprehensive digital archive and interactive AI to
 
 ---
 
+## Live link
+The application is hosted at:
+https://huggingface.co/spaces/Sudheshnaa/telugu-cultural-heritage
+
+## Demo Video of the working website
+
+## Images of the working website 
+
 ## Getting Started
 
 ### Prerequisites
