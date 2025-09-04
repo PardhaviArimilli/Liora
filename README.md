@@ -137,7 +137,8 @@ Contributions are welcome! Please follow community guidelines for submitting bug
 
 ## License
 
-This project is licensed . See `LICENSE` file for details.
+This project is licensed.`LICENSE` file for details.
+
 ---
 
 ## Acknowledgements
