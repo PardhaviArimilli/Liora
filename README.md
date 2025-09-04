@@ -1,111 +1,162 @@
-# LIORA: Your Stories, Our AI
+# తెలుగు సాంసృతిక వారసత్వం
 
-## 🌟 Project Overview
-
-**LIORA** is a multilingual digital archive and interactive AI system designed to preserve and revitalize India's rich heritage of folk tales and oral storytelling traditions. Developed as part of the Swechha AI Internship 2025, LIORA empowers communities by enabling them to digitally contribute their stories and engage with an AI that responds in local languages.
-
-> "Your stories aren't just preserved — they become part of India's first truly inclusive cultural AI."
-
-
-
-## 👥 Team Members
-
-- **Syed Arif**
-- **Vaddi Mary Micy Mahani**  
-- **Arimilli Pardhavi**  
-- **Vemulavada Sudheshna**  
-- **Kona Martina Rejoice** 
+A digital platform dedicated to preserving, exploring, and celebrating the rich cultural heritage of Telugu-speaking communities. This app combines local data with the Swecha Corpus API to create a vast, multilingual archive of Telugu monuments, traditions, folktales, and cultural narratives.
 
 ---
 
-## 🎯 Goals
+## Team name
+Innofrage
 
-- Build a low-bandwidth, mobile-friendly Streamlit app for multilingual story submission.
-- Develop **Liora**, an AI capable of interacting with users based on collected folk tales.
-- Preserve Indian oral traditions by engaging elders, youth, and educators.
-- Contribute diverse linguistic data to create an inclusive Indian AI ecosystem.
+## Team Members
 
----
-
-## 👤 Target Audience
-
-- **Elders (Oral Archivists)** – Preservers of traditional stories.
-- **Youths (Tech-Savvy Facilitators)** – Digitally literate contributors.
-- **Educators & Activists (Cultural Champions)** – Drivers of local participation.
+- **Syed ArifUddin**
+- **Vaddi Mary Micy**
+- **Arimilli Pardhavi**
+- **Vemulavada Sudheshna**
+- **Kona Martina Rejoice**
 
 ---
 
-## 💡 Key Features
+## Project Overview
 
-- 🗣️ **Multilingual Story Submission** in native dialects.
-- 🤖 **Interactive AI (Liora)** that can answer questions and generate new narratives.
-- 🌐 **Offline-Friendly Design** for rural and semi-urban access.
-- 🔐 **Ethical Framework** with transparency, privacy, and cultural respect.
+This project aims to build a comprehensive digital archive and interactive AI tool named *Liora*, which allows users—especially rural and semi-urban communities—to contribute, access, and engage with cultural material in Telugu. It fosters cultural pride and supports the preservation of oral and written traditions through an accessible, low-bandwidth Streamlit application.
 
 ---
 
-## 🚀 Outreach Strategy
+## Features
 
-### 🔸 Local Engagement
-- Partner with teachers, NGOs, and community leaders.
-- Host workshops and storytelling sessions.
-
-### 🔸 Digital Reach
-- Promote via WhatsApp, simple videos, and regional messages.
-- Showcase Liora's interaction ability to build curiosity.
-
-### 🔸 Retention
-- Share weekly highlights, send digital thank-yous, and feature top stories.
+- **Multilingual User Interface** primarily in Telugu, with support for interaction in local languages.
+- **Content Upload**: Images, videos, and texts across four categories — monuments, culture, traditions, and folktales.
+- **Smart Search**: Combines local storage and Swecha Corpus API powered search with semantic and keyword matching.
+- **AI Classification**: Automated classification of cultural content using deep learning models.
+- **Interactive Riddles and Games** in Telugu to engage users and promote cultural learning.
+- **Swecha API Integration** for extended dataset access, upload, and seamless data synchronization.
+- **Robust Error Handling** with fallback to offline mode and clear feedback messages in Telugu.
 
 ---
 
-## 📏 Success Metrics
+## Live link
+The application is hosted at:
+https://huggingface.co/spaces/Sudheshnaa/telugu-cultural-heritage
 
-- Total stories and prompts collected
-- Language and dialect diversity
-- Community engagement and retention
-- Quality of AI responses
+## Demo Video of the working website
+https://drive.google.com/file/d/1jPVb9vv10VhiKKS6Lt0yCz8Q1kzRNifY/view?usp=sharing
+
+## Images of the working website 
+https://drive.google.com/drive/folders/1oZK-JHCd782FKb3l_mkUVgOyGQZngUMV?usp=sharing
+
+## Getting Started
+
+### Prerequisites
+
+- Python 3.8+
+- Access to the Git repository (or local files)
+- Proper folder structure with required data and model files.
+
+### Installation
+
+1. Clone the repository:
+
+git clone <repository-url>
+cd <repository-folder>
+
+text
+
+2. Install dependencies:
+
+pip install -r requirements.txt
+
+text
+
+3. Place trained model files (`cultural_classifier.pth`, `text_classifier.pth`, `text_vectorizer.pkl`) under the `models/` directory.
+
+4. Fill the `data/` folder with cultural assets categorized properly.
+
+5. Configure API by editing `swecha_config.py` if needed.
+
+6. Run the Streamlit application:
+
+streamlit run app.py
+
+text
 
 ---
 
-## 📅 Development Phases
+## Directory Structure
 
-1. **Phase 1 – Pilot**  
-   Test in rural Telangana, gather stories, and refine the app and Liora's capabilities.
+- `app.py` - Main Streamlit app.
+- `local_utils.py` - Helpers for data loading, preprocessing, and ML models.
+- `swecha_api.py` - API client for Swecha integration.
+- `swecha_config.py` - API configuration settings.
+- `models/` - Pretrained ML models and vectorizers.
+- `data/` - Organized cultural data (images, texts, videos).
+- `background/` - Background images for UI.
+- `requirements.txt` - Python dependencies.
 
-2. **Phase 2 – Regional Expansion**  
-   Scale across Telangana and neighboring states using localized content and partnerships.
-
-3. **Phase 3 – National Rollout**  
-   Engage contributors across India, strengthen multilingual AI interaction, and ensure sustained cultural data collection.
+data/
+monuments/
+culture/
+traditions/
+folktales/
+models/
+cultural_classifier.pth
+text_classifier.pth
+text_vectorizer.pkl
+background/
+monuments_image.jpg
+culture_image.jpg
+traditions_image.jpg
+folktales_image.jpg
+app.py
+local_utils.py
+swecha_api.py
+swecha_config.py
+README.md
+CONTRIBUTING.md
+CHANGELOG.md
+LICENSE
+requirements.txt
 
 ---
 
-## 🔐 Ethical Considerations
+## Usage
 
-- Informed consent in local languages
-- Data stored securely and used transparently
-- No personal re-identification
-- Respect for cultural nuances in stories and AI output
-
----
-
-## 📎 Tools Used
-
-- **Python + Streamlit** – Frontend for story submission
-- **OpenAI / LLMs** – For Liora's interactive storytelling
-- **Google Sheets/CSV** – Lightweight backend for data capture
-- **WhatsApp & Local Outreach** – Community interaction
+- Select cultural category and upload images, videos, or text files.
+- Search content using keywords or semantic queries.
+- Enjoy interactive riddles in Telugu.
+- Access Swecha API functionality to broaden dataset reach.
+- Monitor and toggle API status in the dedicated status page.
 
 ---
 
-## 📬 Get Involved
+## Contribution
 
-Do you have a story from your grandparents? Want your village tales heard?  
-Join us in building **Liora**, the voice of India’s folk heritage.
+Contributions are welcome! Please follow community guidelines for submitting bug fixes, new features, or data improvements. Refer to the `CONTRIBUTING.md` for detailed instructions.
 
 ---
 
-> _“We don’t just collect stories — we amplify voices.”_  
-> — Team LIORA, Swecha AI Internship 2025
+## License
 
+This project is licensed under MIT License. See `LICENSE` file for details.
+
+---
+
+## Acknowledgements
+
+Special thanks to the Swecha Corpus team and viswam.ai for API infrastructure and assistance. Together, we strive to preserve and promote Telugu cultural heritage through technology.
+
+---
+
+## References
+
+- Swecha API Documentation
+- Project report and cultural data provided within the repository
+- Detailed AI and cultural content strategy document
+
+---
+
+## Contact
+
+For questions and collaboration, reach out to the team via project GitHub or designated community channels.
+
+---

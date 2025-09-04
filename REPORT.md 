@@ -1,0 +1,217 @@
+# తెలుగు సాంసృతిక వారసత్వం (Telugu Cultural Heritage)
+
+## Team Name
+Innofrage
+
+## Team Members
+- Syed ArifUddin
+- Vaddi Mary Micy
+- Arimilli Pardavi
+- Vemulavada Sudheshna
+- Kona Martina Rejoice
+
+---
+1. Introduction
+The Telugu Cultural Heritage project is a comprehensive digital initiative aimed at preserving and promoting the rich cultural legacy of Telugu speaking communities through a multimedia platform. It leverages modern AI techniques, machine learning models, and integration with the Swecha Corpus API for enhanced content retrieval and user interaction. The project is built on Streamlit and hosted live at Hugging Face Spaces, making it accessible and user-friendly.
+
+2. Project Goals and Objectives
+Digitally archive Telugu folk tales, traditions, monuments, and cultural practices across multiple media types (texts, images, videos).
+
+Provide semantic and keyword-based search over combined local and Swecha API datasets.
+
+Offer users an interactive AI assistant to engage with Telugu cultural content, including riddles and folklore narratives.
+
+Enable easy content upload both locally and to Swecha API to foster community-driven expansion.
+
+Support multilingual, low-bandwidth access suitable for rural and semi-urban Telugu audiences.
+
+3. Technology Stack and Architecture
+Frontend & Backend: Streamlit app that manages UI, session state, file uploads, and data display.
+
+Modeling: PyTorch is used for image, text, and video classification with custom CNNs and text classifiers.
+
+Data Processing: OpenCV and Pillow libraries for multimedia content preprocessing.
+
+Semantic Search: TF-IDF vectorization and cosine similarity calculations power semantic document retrieval.
+
+API Integration: Swecha Corpus API enriches search results and enables cloud-based content uploads.
+
+File handling: Organized local directory structure by categories and media types for systematic storage.
+
+4. Functional Overview
+4.1 User Interface
+Responsive design with Telugu UI text for cultural resonance.
+
+Navigation buttons for categorized cultural content: स्मारकాలు (Monuments), संस्कृति (Culture), సంప్రదాయాలు (Traditions), జానపద కథలు (Folktales).
+
+File upload modules supporting images, videos, and texts.
+
+Riddles section for cultural engagement and learning.
+
+API status dashboard for monitoring the Swecha API connectivity.
+
+4.2 Content Management
+Image, text, and video classification models preprocess incoming data.
+
+Local browsing of categorized multimedia.
+
+Search across local and online datasets with clear source tagging (Local or Swecha API).
+
+Dual-upload mechanism saves files locally and optionally on the Swecha API.
+
+4.3 AI Interaction
+Interactive riddles presented with Telugu questions and answers.
+
+AI-assisted semantic search to find nuanced content beyond keyword matching.
+
+Machine learning classifiers automatically categorize uploaded media for metadata accuracy.
+
+5. Data and Models
+5.1 Content Categories
+The Telugu Cultural Heritage application organizes content into the following major categories to facilitate easy navigation and thematic exploration of Telugu culture:
+
+Monuments (స్మారకాలు):
+Digitized images, descriptions, and multimedia resources related to historical landmarks, temples, heritage sites, and architectural marvels relevant to Telugu culture.
+
+Cultural Practices (సంస్కృతి):
+Coverage of festivals, ceremonies, traditional arts, crafts, and other living cultural practices maintained and celebrated by communities.
+
+Traditional Customs (సంప్రదాయాలు):
+Detailed documentation of rituals, customs, folk traditions, and ancestral ways of life passed down through generations.
+
+Folk Stories and Narratives (జానపద కథలు):
+Collections of oral folk tales, legends, myths, and narrative art forms indigenous to Telugu-speaking regions.
+
+Riddles (పొడుపు కథలు):
+An interactive section that presents culturally rich Telugu riddles, presenting questions in the native language with instant reveal of answers. This section serves both as an educational tool and an engaging cultural pastime, connecting users with traditional wisdom and playful language.
+
+User Uploads (ఉపయోగకర్తలు అప్‌లోడ్ చేసినవి):
+A key community-driven feature allowing users to upload images, text documents, and videos relevant to Telugu culture. Uploads first save locally then get seamlessly shared and synchronized with the Swecha API backend, ensuring broader accessibility, preservation, and contribution to the collective digital Telugu heritage corpus.
+
+Integration of User Uploads with Swecha API
+Upon uploading, files are validated by type (image, text, video) and categorized into respective folders.
+
+Supported file formats and maximum upload sizes conform to Swecha API requirements configured via swecha_config.py.
+
+The .upload_content() method from the Swecha API client within the app handles automatic upload of user contributions to the Swecha cloud platform.
+
+Upload progress and success/failure status are clearly communicated in the UI, with fallbacks to local storage if API connectivity is unavailable.
+
+This integration fosters a growing Telugu cultural corpus accessible beyond local boundaries, harmonizing grassroots participation with centralized digital preservation efforts.
+
+Suggested UI/UX Flow for Upload & Riddles
+Riddles Page:
+
+Displays a sequence of curated riddles in Telugu with a "Show Answer" toggle for user engagement.
+
+Includes navigation buttons to flip through the riddle set.
+
+Lightweight for low bandwidth scenarios.
+
+Upload Page:
+
+Allows selection of category and content type.
+
+Multi-format file uploader with previews (text snippet or thumbnail).
+
+Submits file, triggers validation, local save, and then API upload postprocessing.
+
+Provides real-time feedback on upload status and API health status.
+
+Visual Media Suggestions for Report
+Screenshot of the Riddles Interface showcasing a sample riddle and answer toggle.
+
+Screenshot or diagram of the Upload Workflow, illustrating local upload and Swecha API synchronization steps.
+
+Flowchart detailing user interaction with uploads passing through local storage to Swecha backend.
+
+5.2 Classification Models
+CulturalClassifier: CNN-based image classification for cultural categories.
+
+TextClassifier: Feedforward neural net for textual data classification.
+
+VideoClassifier: Frame-wise classification aggregated across video frames.
+
+5.3 Dataset
+Locally curated images, text files (including CSVs), and videos stored in structured folders.
+
+Swecha Corpus data accessed via API for large-scale Telugu cultural content.
+
+6. Deployment and Live Application
+6.1 Live link
+The application is hosted at:
+https://huggingface.co/spaces/Sudheshnaa/telugu-cultural-heritage
+
+Users can browse, search, upload content, and interact with riddles and AI features via this link.
+
+6.2 Demo Video
+A 5-7 minute video showcases key features:
+
+UI walkthrough
+
+Content upload and classification
+
+Search and results from Swecha API
+
+Riddles interaction
+
+API status monitoring
+
+7. Proposed Visual Media to Include in the Report
+7.1 Images
+Screenshot of the Streamlit app main interface showing category selection.
+
+File upload interface with sample image and text files.
+
+Riddles display section with sample question and answer in Telugu.
+
+Search results page showing combined local and API results.
+
+(https://drive.google.com/drive/folders/1oZK-JHCd782FKb3l_mkUVgOyGQZngUMV?usp=sharing)
+
+7.2 Demo Video
+https://drive.google.com/file/d/1jPVb9vv10VhiKKS6Lt0yCz8Q1kzRNifY/view?usp=sharing
+Timestamp key actions in the video, such as starting the app, uploading files, searching, and interacting with AI riddles.
+
+Indicate video file format and recommended hosting (e.g., YouTube, Vimeo, direct Hugging Face Space video if available).
+
+8. User Engagement & Community Impact
+Enables rural and semi-urban Telugu communities to digitally preserve heritage.
+
+Encourages active participation by allowing uploads and interaction.
+
+Supports educational efforts by teachers and cultural activists.
+
+Fosters pride and inclusiveness with Telugu-language UI and AI features.
+
+9. Future Enhancements
+Multi-language AI interaction with other Indian languages.
+
+Enhanced semantic search with transformer NLP models.
+
+User authentication and role-based content moderation.
+
+Mobile-friendly UI improvements.
+
+Richer multimedia content types and interactive storytelling.
+
+10. Conclusion
+The Telugu Cultural Heritage project combines modern AI, community-driven content, and API integrations to build an inclusive digital platform for Telugu cultural preservation. Its easy-to-use Streamlit app, enriched search, classification, and interactive riddles foster awareness, learning, and pride in Telugu traditions.
+
+Appendix
+Live App: https://huggingface.co/spaces/Sudheshnaa/telugu-cultural-heritage
+
+Demo Video: (https://drive.google.com/file/d/1jPVb9vv10VhiKKS6Lt0yCz8Q1kzRNifY/view?usp=sharing)
+
+Contact: Innofrage Team
+
+If this report is destined for markdown documentation, add images using:
+
+text
+![App Interface Screenshot](https://drive.google.com/drive/folders/1oZK-JHCd782FKb3l_mkUVgOyGQZngUMV?usp=sharing)
+
+![Search Results](https://drive.google.com/drive/folders/1oZK-JHCd782FKb3l_mkUVgOyGQZngUMV?usp=sharing)
+For videos, embed or link:
+
+text
+[Demo Video](https://drive.google.com/file/d/1jPVb9vv10VhiKKS6Lt0yCz8Q1kzRNifY/view?usp=sharing)
